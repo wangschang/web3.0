@@ -343,6 +343,8 @@ web3研究社
 [https://seedao.xyz/](https://seedao.xyz/)
 [HostDeFi — free token safety scanner + multi-chain markets explorer](https://hostdefi.com)
 
+[Bitpont Earn — 按链和协议比较 DeFi 资金池的基础年化收益率、奖励年化收益率和锁仓量（英文）](https://www.bitpont.com/earn/explore/)
+
 
 
 ## 19.erc/brc等其他协议
