@@ -187,6 +187,10 @@ BuildlerDAO
 
 [Ethereum White Paper](https://github.com/ethereum/wiki/wiki/%5B%E4%B8%AD%E6%96%87%5D-%E4%BB%A5%E5%A4%AA% E5%9D%8A%E7%99%BD%E7%9A%AE%E4%B9%A6)
 
+[Nano (XNO) White Paper PDF](https://content.nano.org/whitepaper/Nano_Whitepaper_en.pdf)
+
+[Nano Living Whitepaper (official, continuously updated protocol design docs)](https://docs.nano.org/living-whitepaper/)
+
 ## 15.Report
 
 [Web3.0 Creator Economic Report: The development status and imagination space of CreatorFi (2023-01-16)](https://www.theblockbeats.info/report)

@@ -291,6 +291,10 @@ web3研究社
 
 [solana白皮书](https://solana.com/solana-whitepaper.pdf)
 
+[Nano (XNO) 白皮书中文版PDF](https://content.nano.org/whitepaper/Nano_Whitepaper_zh.pdf)
+
+[Nano Living Whitepaper（官方持续更新的协议设计文档，英文）](https://docs.nano.org/living-whitepaper/)
+
 
 ## 15.报告
 
